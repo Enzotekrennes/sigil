@@ -74,8 +74,6 @@ renderer and the exports.
 
 ## Main decisions
 
-The full list, with the options rejected, is in `docs/03-plan.md` (decisions D1 to D21).
-
 | Decision | Choice | Why |
 |---|---|---|
 | App shape | Single-page app with Vite, no Next.js | No server and no routes: a static site is enough |

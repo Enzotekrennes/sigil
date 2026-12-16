@@ -4,8 +4,8 @@
  * Exposes `useTraceReplay`. With motion allowed, a replay restarts the
  * tracing animation (a new replay token for `SigilRenderer`). Under
  * `prefers-reduced-motion: reduce`, it draws the sigil step by step instead:
- * each replay adds one step, the press after the last step starts over
- * (docs/design.md, "Animation du tracé"). A new sigil always shows whole.
+ * each replay adds one step, the press after the last step starts over.
+ * A new sigil always shows whole.
  * Holds no timer and stores nothing outside React state.
  */
 import { useState } from 'react';

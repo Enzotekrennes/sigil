@@ -1,7 +1,7 @@
 /*
  * Styles of Dialog.tsx: a panel on the surface colour with the one real
  * shadow level of the design, centred over a faded page; full screen under
- * 640 px (docs/design.md, Export). Every value comes from tokens.css.
+ * 640 px. Every value comes from tokens.css.
  */
 
 .dialog {

@@ -572,7 +572,7 @@ test.describe('scenario 2: reduced motion', () => {
     // The end mark is there as soon as the 150 ms fade is over.
     await waitForAnimationsToFinish(page);
     await expect(sigil(page).locator('[data-mark="end-bar"]')).toHaveCSS('opacity', '1');
-    // Only the 150 ms fade of design.md remains: no tracing, no pen movement.
+    // Only the 150 ms fade remains: no tracing, no pen movement.
     expect((await sigilAnimations(page)).map((a) => a.name)).toEqual(['sigil-renderer-fade']);
   });
 

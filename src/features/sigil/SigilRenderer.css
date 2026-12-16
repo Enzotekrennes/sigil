@@ -2,7 +2,7 @@
  * Colours and tracing animation of SigilRenderer.tsx.
  * Every colour, duration and easing comes from tokens.css.
  *
- * Tracing (see "Animation du tracé" in docs/design.md): each animated path
+ * Tracing: each animated path
  * and the framing circle have pathLength="1", so stroke-dashoffset goes from
  * 1 (hidden) to 0 (fully drawn). The component sets per stroke:
  *   --trace-share     fraction of the tracing time spent on the stroke;

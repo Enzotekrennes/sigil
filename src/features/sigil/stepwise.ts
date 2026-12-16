@@ -1,7 +1,7 @@
 /**
  * Step-by-step replay of a sigil, for users who asked for reduced motion:
  * instead of an animated tracing, each press of "replay" draws one more step,
- * without any movement (docs/design.md, "Animation du tracé").
+ * without any movement.
  *
  * Exposes `stepwiseStepCount` and `revealSteps`. A step is one segment of a
  * single-stroke sigil (kamea: from one letter's cell to the next) or one

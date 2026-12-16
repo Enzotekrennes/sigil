@@ -17,13 +17,13 @@ import { MARK_REFERENCE_STROKE_WIDTH } from './frame.ts';
 import { lineEndsFor } from './style.ts';
 import type { Box, Point, Sigil } from './types.ts';
 
-/** Default stencil stroke, in millimetres on paper: a fine-line needle (docs/design.md). */
+/** Default stencil stroke, in millimetres on paper: a fine-line needle. */
 export const STENCIL_STROKE_MM_DEFAULT = 0.6;
 
 /** Thinnest stencil stroke offered, in millimetres: below it a transfer loses the line. */
 export const STENCIL_STROKE_MM_MIN = 0.3;
 
-/** Thickest stencil stroke offered, in millimetres (docs/design.md). */
+/** Thickest stencil stroke offered, in millimetres. */
 export const STENCIL_STROKE_MM_MAX = 1.2;
 
 /** Step of the millimetre setting. */

@@ -1,6 +1,6 @@
 /*
  * Styles of StatusMessage.tsx: icon and text in the tone colour, on the
- * surface so the semantic colours keep the contrast listed in docs/design.md.
+ * surface so the semantic colours keep enough contrast.
  * Every value comes from tokens.css.
  */
 

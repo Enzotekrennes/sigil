@@ -21,7 +21,7 @@
 :root {
   color-scheme: light;
 
-  /* Color: ink on paper. Contrast ratios are listed in docs/design.md. */
+  /* Color: ink on paper. */
   --color-bg: #f3eee3;
   --color-surface: #faf7f0;
   --color-surface-sunken: #e9e2d3;

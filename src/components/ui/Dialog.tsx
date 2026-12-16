@@ -9,7 +9,7 @@
  * native element leaves to the page: Tab and Shift+Tab wrap around inside the
  * dialog (focus never escapes to the page or the browser bar), and the focus
  * goes back to the element that had it before opening. Full screen under
- * 640 px (docs/design.md, Export). Carries no text of its own.
+ * 640 px. Carries no text of its own.
  */
 import { useEffect, useId, useRef } from 'react';
 import type { KeyboardEvent, ReactNode } from 'react';

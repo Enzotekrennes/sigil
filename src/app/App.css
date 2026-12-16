@@ -1,6 +1,5 @@
 /*
- * Page layout of App.tsx, mobile first, following "Mise en page" in
- * docs/design.md:
+ * Page layout of App.tsx, mobile first:
  *   < 768      one column: controls, scene, style, panel; 16 px gutter;
  *   768–1023   one centred column (max 640), intention and method side by side;
  *   1024–1279  two columns (320 / 1fr), style under the controls, the panel

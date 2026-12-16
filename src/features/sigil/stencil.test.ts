@@ -56,7 +56,7 @@ describe('snapStencilStrokeMm', () => {
     expect(snapStencilStrokeMm(value)).toBe(expected);
   });
 
-  it('offers 0.3 to 1.2 mm, 0.6 mm by default (docs/design.md)', () => {
+  it('offers 0.3 to 1.2 mm, 0.6 mm by default', () => {
     expect([STENCIL_STROKE_MM_MIN, STENCIL_STROKE_MM_DEFAULT, STENCIL_STROKE_MM_MAX]).toEqual([
       0.3, 0.6, 1.2,
     ]);

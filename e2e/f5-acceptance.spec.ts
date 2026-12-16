@@ -1,6 +1,6 @@
 /**
  * Independent acceptance spec of feature F5 (tattoo stencil mode and real-size
- * PDF), written from the four acceptance scenarios of docs/03-plan.md and run
+ * PDF), written from its four acceptance scenarios and run
  * against the production build.
  *
  * Covers: the stencil on screen (pure black, single line, no framing circle, no

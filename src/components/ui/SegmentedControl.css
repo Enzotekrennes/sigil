@@ -1,7 +1,7 @@
 /*
  * Styles of SegmentedControl.tsx. The radio itself is visually hidden; its
  * state is drawn on the sibling `.segmented__face`. Selected: accent
- * background with on-accent text, as specified in docs/design.md.
+ * background with on-accent text.
  * Every value comes from tokens.css.
  */
 

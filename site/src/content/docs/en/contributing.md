@@ -7,8 +7,8 @@ description: How to propose a change to Sigil, the checks it must pass, how to d
 
 - Read [Architecture](/sigil/docs/en/architecture/): each feature has its folder under
   `src/features/` and a public API in its `index.ts`.
-- Decisions and their reasons are recorded in `docs/03-plan.md` (in French). A change that
-  goes against one of them starts with a discussion, not a pull request.
+- The same page lists the main decisions and their reasons. A change that goes against one
+  of them starts with a discussion, not a pull request.
 
 ## Make a change
 

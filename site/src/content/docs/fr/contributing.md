@@ -7,8 +7,8 @@ description: Comment proposer une modification de Sigil, les vérifications à p
 
 - Lisez [Architecture](/sigil/docs/fr/architecture/) : chaque fonctionnalité a son dossier
   sous `src/features/` et une API publique dans son `index.ts`.
-- Les décisions et leurs raisons sont consignées dans `docs/03-plan.md` (en français). Une
-  modification qui va contre l'une d'elles commence par une discussion, pas par une pull
+- La même page liste les principales décisions et leurs raisons. Une modification qui va
+  contre l'une d'elles commence par une discussion, pas par une pull
   request.
 
 ## Faire une modification

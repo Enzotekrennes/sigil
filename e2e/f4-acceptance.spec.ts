@@ -1167,7 +1167,7 @@ test.describe('keyboard and small screen', () => {
     const box = await exporter.boundingBox();
     expect(box?.x ?? -1).toBeGreaterThanOrEqual(0);
     expect((box?.x ?? 0) + (box?.width ?? 0)).toBeLessThanOrEqual(375);
-    // Touch targets of at least 44 px (design.md).
+    // Touch targets of at least 44 px.
     expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       375,

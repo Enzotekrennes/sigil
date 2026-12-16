@@ -12,7 +12,7 @@
  * from tokens.css.
  */
 
-/* Strip of the intention's letters: removed ones struck through and muted (LetterStrip in docs/design.md). */
+/* Strip of the intention's letters: removed ones struck through and muted. */
 .letter-strip {
   display: flex;
   flex-wrap: wrap;

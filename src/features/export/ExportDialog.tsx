@@ -1,6 +1,6 @@
 /**
- * "Export" button of the scene and the dialog it opens (docs/design.md,
- * Export): choice of format (SVG, PNG, PDF), PNG resolution (1024, 2048 or
+ * "Export" button of the scene and the dialog it opens:
+ * choice of format (SVG, PNG, PDF), PNG resolution (1024, 2048 or
  * 4096 px), and for the PDF the real size in centimetres and the stroke in
  * millimetres of the tattoo stencil; a thumbnail of the file to come; a
  * "Download" button with a loading state while the file is written.

@@ -4,7 +4,7 @@
  * The step list itself (numbered titles, texts, notes) comes from
  * ExplanationSteps.css. When the panel is at least 34rem wide (the
  * 1024–1279 px layout, where it sits under the scene), the square moves to a
- * second column next to the first three steps, as docs/design.md asks. The
+ * second column next to the first three steps. The
  * panel's container (`container-type`) is declared by the page layout.
  * Every colour, size and spacing comes from tokens.css.
  */

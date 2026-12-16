@@ -75,9 +75,6 @@ Le `Sigil` ne porte ni couleur ni épaisseur de trait. Elles viennent de `StyleO
 
 ## Principales décisions
 
-La liste complète, avec les options écartées, se trouve dans `docs/03-plan.md` (décisions
-D1 à D21).
-
 | Décision | Choix | Pourquoi |
 |---|---|---|
 | Forme de l'app | App d'une seule page avec Vite, sans Next.js | Ni serveur ni routes : un site statique suffit |

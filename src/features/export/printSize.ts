@@ -17,7 +17,7 @@ export const PRINT_SIZE_MIN_CM = 1;
 /** Largest print size, in centimetres (plan, F5): the height a portrait A4 page can hold. */
 export const PRINT_SIZE_MAX_CM = 25;
 
-/** Size proposed when the dialog first opens, in centimetres (docs/design.md, Export). */
+/** Size proposed when the dialog first opens, in centimetres. */
 export const PRINT_SIZE_DEFAULT_CM = 8;
 
 /** Why a typed print size is refused. */

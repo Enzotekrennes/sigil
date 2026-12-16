@@ -1,6 +1,6 @@
 /*
  * Styles of SigilStage.tsx: a square on the surface colour, the only element
- * of the page that leaves the page background (docs/design.md, layout);
+ * of the page that leaves the page background;
  * pure white in tattoo stencil mode, whatever the theme.
  * Every value comes from tokens.css.
  */
