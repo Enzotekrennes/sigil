@@ -17,6 +17,13 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # typescript-eslint and typedoc do not accept TypeScript 7 yet.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+      # Follows the Node.js version of the workflow.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
     groups:
       npm-dependencies:
         patterns: ['*']
@@ -25,6 +32,10 @@ updates:
     directory: /site
     schedule:
       interval: weekly
+    ignore:
+      # typescript-eslint and typedoc do not accept TypeScript 7 yet.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
     groups:
       docs-dependencies:
         patterns: ['*']
