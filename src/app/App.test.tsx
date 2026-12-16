@@ -493,6 +493,8 @@ describe('App', () => {
   });
 
   it('starts the style section folded on narrow screens', () => {
+    // No media query matches, the wide screen one included.
+    mockReducedMotion(false);
     render(<App />);
 
     const section = screen.getByRole('heading', { name: 'Style' }).closest('details');
